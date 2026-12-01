@@ -1,0 +1,53 @@
+/* Tarjeta de producto (mismo estilo que .card: radio, sombra y borde amarillo) */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  border-top: 5px solid var(--amarillo);
+  overflow: hidden;
+  transition: box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  box-shadow: var(--sombra-fuerte);
+}
+
+/* Todas las fotos con la misma proporción */
+.product-card__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.product-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.25rem;
+}
+
+.product-card__name {
+  font-size: 1.35rem;
+  margin-bottom: 0.3em;
+}
+
+.product-card__desc {
+  color: var(--oscuro-suave);
+  flex: 1; /* Empuja precio y botón hacia abajo para alinear tarjetas */
+}
+
+.product-card__price {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--rojo);
+  margin-bottom: 0.8rem;
+}
+
+.product-card__price span {
+  font-size: 0.9rem;
+  color: var(--oscuro-suave);
+  font-weight: 700;
+}

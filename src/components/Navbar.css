@@ -1,0 +1,131 @@
+/* Barra de navegación fija arriba */
+.navbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  background: var(--blanco);
+  box-shadow: 0 2px 12px rgba(43, 27, 18, 0.1);
+  border-bottom: 4px solid var(--amarillo);
+}
+
+.navbar__inner {
+  height: var(--altura-navbar);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.navbar__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--rojo);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navbar__logo-icon {
+  font-size: 1.4rem;
+}
+
+/* Botón hamburguesa (solo en celular y tableta) */
+.navbar__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: var(--radio-pequeno);
+  background: var(--amarillo);
+  color: var(--oscuro);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* Menú desplegable en celular */
+.navbar__menu {
+  position: absolute;
+  top: calc(var(--altura-navbar) + 4px);
+  left: 0;
+  right: 0;
+  background: var(--blanco);
+  padding: 1rem;
+  box-shadow: var(--sombra);
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: calc(100vh - var(--altura-navbar));
+  overflow-y: auto;
+}
+
+.navbar__menu.is-open {
+  display: flex;
+}
+
+.navbar__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navbar__link {
+  display: block;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radio-pequeno);
+  color: var(--oscuro);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar__link:hover {
+  background: var(--amarillo-claro);
+}
+
+/* Sección activa */
+.navbar__link.is-active {
+  background: var(--amarillo);
+  color: var(--oscuro);
+}
+
+/* Escritorio: menú en línea, sin hamburguesa */
+@media (min-width: 1100px) {
+  .navbar__toggle {
+    display: none;
+  }
+
+  .navbar__menu {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+    box-shadow: none;
+    background: transparent;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .navbar__links {
+    flex-direction: row;
+    gap: 0.15rem;
+  }
+
+  .navbar__link {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .navbar__cta {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.95rem;
+  }
+}

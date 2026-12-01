@@ -1,0 +1,57 @@
+/* Sección Quiénes somos */
+.about__grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about__text {
+  font-size: 1.05rem;
+}
+
+.about__figure {
+  margin: 0;
+}
+
+/* Misma proporción que el resto de fotos */
+.about__figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.about__cards {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.about__card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.about__card h3 {
+  font-size: 1.35rem;
+  color: var(--rojo);
+}
+
+.about__card p {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .about__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 992px) {
+  .about__grid {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 3rem;
+  }
+}

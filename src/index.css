@@ -1,0 +1,264 @@
+/* =============================================================
+   Estilos globales de Arepas Las Delicias
+   Aquí están la paleta de colores, las tipografías y los estilos
+   compartidos (botones, tarjetas, secciones) que usa todo el sitio.
+   ============================================================= */
+
+:root {
+  /* ---- Paleta cálida (únicos colores del sitio) ---- */
+  --amarillo: #ffc72c;        /* Principal */
+  --amarillo-claro: #fff6d9;  /* Fondo suave de secciones alternas */
+  --naranja: #f28c28;         /* Acentos e íconos */
+  --rojo: #b3261e;            /* Botones principales */
+  --rojo-oscuro: #8c1d17;     /* Hover de botones */
+  --blanco: #ffffff;          /* Fondos */
+  --oscuro: #2b1b12;          /* Texto */
+  --oscuro-suave: #5a4236;    /* Texto secundario */
+  --verde-whatsapp: #1f8f4e;  /* Solo para el botón de WhatsApp */
+
+  /* ---- Tipografías (solo estas dos) ---- */
+  --fuente-titulos: 'Baloo 2', system-ui, sans-serif;
+  --fuente-texto: 'Nunito', system-ui, sans-serif;
+
+  /* ---- Formas compartidas ---- */
+  --radio: 18px;
+  --radio-pequeno: 12px;
+  --sombra: 0 8px 24px rgba(43, 27, 18, 0.12);
+  --sombra-fuerte: 0 14px 32px rgba(43, 27, 18, 0.2);
+  --altura-navbar: 68px;
+  --ancho-maximo: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Evita que la barra fija tape el título de cada sección */
+  scroll-padding-top: var(--altura-navbar);
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--oscuro);
+  background: var(--blanco);
+  overflow-x: hidden; /* Nunca scroll horizontal en celular */
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--rojo);
+}
+
+/* Foco visible para navegación con teclado */
+:focus-visible {
+  outline: 3px solid var(--oscuro);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Enlace "saltar al contenido": solo aparece con el teclado */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 200;
+  background: var(--oscuro);
+  color: var(--blanco);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radio-pequeno);
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ---------- Estructura de secciones ---------- */
+.container {
+  width: 100%;
+  max-width: var(--ancho-maximo);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section--alt {
+  background: var(--amarillo-claro);
+}
+
+.section__header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+
+.section__eyebrow {
+  display: inline-block;
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  color: var(--rojo);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.section__title {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.section__lead {
+  color: var(--oscuro-suave);
+  font-size: 1.05rem;
+}
+
+/* ---------- Botones (mismo estilo en todo el sitio) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--sombra);
+}
+
+.btn--primary {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+.btn--primary:hover {
+  background: var(--rojo-oscuro);
+}
+
+.btn--secondary {
+  background: var(--amarillo);
+  color: var(--oscuro);
+}
+.btn--secondary:hover {
+  background: var(--naranja);
+}
+
+.btn--outline {
+  background: var(--blanco);
+  color: var(--rojo);
+  border-color: var(--rojo);
+}
+.btn--outline:hover {
+  background: var(--amarillo-claro);
+}
+
+.btn--whatsapp {
+  background: var(--verde-whatsapp);
+  color: var(--blanco);
+}
+.btn--whatsapp:hover {
+  filter: brightness(0.92);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+/* ---------- Tarjeta base (misma en todas las secciones) ---------- */
+.card {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  border-top: 5px solid var(--amarillo);
+  padding: 1.5rem;
+}
+
+/* ---------- Íconos en círculo ---------- */
+.icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--amarillo);
+  color: var(--rojo);
+  font-size: 1.4rem;
+}
+
+/* ---------- Textos pequeños de aviso ---------- */
+.nota {
+  font-size: 0.85rem;
+  color: var(--oscuro-suave);
+}
+
+/* ---------- Animación de aparición al hacer scroll ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Respeta la preferencia de menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .btn,
+  .btn:hover {
+    transition: none;
+    transform: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+  .section {
+    padding: 5.5rem 0;
+  }
+}
