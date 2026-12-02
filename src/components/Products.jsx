@@ -1,11 +1,16 @@
 import { FaCalendarCheck } from 'react-icons/fa';
-import { enlaceWhatsApp } from '../data/config.js';
 import products from '../data/products.js';
 import ProductCard from './ProductCard.jsx';
 import './Products.css';
 
 // Sección 3: Productos y servicios
 export default function Products() {
+  // Al pedir una cotización, avisamos al formulario para que
+  // seleccione "Encargo para evento" automáticamente.
+  const solicitarCotizacion = () => {
+    window.dispatchEvent(new CustomEvent('seleccionar-tipo', { detail: 'Encargo para evento' }));
+  };
+
   return (
     <section id="productos" className="section section--alt" aria-labelledby="titulo-productos">
       <div className="container">
@@ -34,12 +39,7 @@ export default function Products() {
             <h3>Encargos para reuniones y eventos</h3>
             <p>También preparamos arepas con diferentes acompañamientos.</p>
           </div>
-          <a
-            href={enlaceWhatsApp('Hola, quiero cotizar un encargo para un evento.')}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn--primary"
-          >
+          <a href="#formulario" className="btn btn--primary" onClick={solicitarCotizacion}>
             Solicitar cotización
           </a>
         </div>

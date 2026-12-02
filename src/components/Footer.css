@@ -1,0 +1,117 @@
+/* Pie de página oscuro con acentos amarillos */
+.footer {
+  background: var(--oscuro);
+  color: var(--blanco);
+  padding: 3rem 0 5.5rem; /* Espacio extra abajo para el botón flotante */
+  border-top: 6px solid var(--amarillo);
+}
+
+.footer a {
+  color: var(--blanco);
+}
+
+.footer__grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.footer__brand {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--amarillo);
+  margin: 0;
+}
+
+.footer__slogan {
+  margin: 0;
+}
+
+.footer__heading {
+  font-size: 1.15rem;
+  color: var(--amarillo);
+}
+
+.footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.footer__links a {
+  text-decoration: none;
+}
+
+.footer__links a:hover {
+  color: var(--amarillo);
+  text-decoration: underline;
+}
+
+.footer__social {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.footer__social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--amarillo);
+  color: var(--oscuro);
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.footer__social a:hover {
+  background: var(--naranja);
+}
+
+.footer :focus-visible {
+  outline-color: var(--amarillo);
+}
+
+.footer__bottom {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.85rem;
+}
+
+.footer__credits {
+  margin-bottom: 0.5rem;
+}
+
+.footer__credits-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--amarillo);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.footer__credits-list {
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.footer__copy {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .footer__grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}

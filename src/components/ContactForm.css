@@ -1,0 +1,89 @@
+/* Formulario de contacto */
+.contact-form {
+  scroll-margin-top: calc(var(--altura-navbar) + 1rem);
+}
+
+.contact-form__title {
+  font-size: 1.5rem;
+  color: var(--rojo);
+}
+
+.contact-form__field {
+  margin-bottom: 1rem;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.contact-form label span {
+  color: var(--rojo);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  font-family: var(--fuente-texto);
+  font-size: 1rem; /* 16px evita el zoom automático en iPhone */
+  color: var(--oscuro);
+  background: var(--blanco);
+  border: 2px solid var(--amarillo);
+  border-radius: var(--radio-pequeno);
+  padding: 0.7rem 0.85rem;
+  transition: border-color 0.2s ease;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--naranja);
+  outline: 3px solid var(--oscuro);
+  outline-offset: 2px;
+}
+
+/* Campo con error */
+.contact-form [aria-invalid='true'] {
+  border-color: var(--rojo);
+}
+
+.contact-form__error {
+  color: var(--rojo);
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0.3rem 0 0;
+}
+
+.contact-form__required {
+  margin-bottom: 1rem;
+}
+
+.contact-form__privacy {
+  text-align: center;
+  margin: 0.75rem 0 0;
+}
+
+.contact-form__success {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radio-pequeno);
+  background: var(--amarillo-claro);
+  border-left: 5px solid var(--verde-whatsapp);
+  font-weight: 700;
+}
+
+.contact-form__success svg {
+  color: var(--verde-whatsapp);
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
