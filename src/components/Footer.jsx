@@ -88,8 +88,7 @@ export default function Footer() {
         )}
 
         <p className="footer__copy">
-          © 2026 Arepas Las Delicias – Proyecto académico. Emprendimiento ficticio sin fines
-          comerciales.
+          © 2026 Arepas Las Delicias. Todos los derechos reservados.
         </p>
       </div>
     </footer>

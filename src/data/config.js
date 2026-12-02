@@ -1,6 +1,6 @@
 // =============================================================
 // Configuración general del sitio.
-// TODOS los datos son de EJEMPLO (proyecto académico ficticio).
+// Datos de contacto y redes sociales del negocio.
 // Cámbialos aquí y se actualizarán en toda la página.
 // =============================================================
 
@@ -9,12 +9,11 @@ const config = {
   eslogan: '¡El sabor que alegra tu día!',
 
   // Número de WhatsApp en formato internacional, sin "+" ni espacios.
-  // Número de ejemplo, reemplazar.
-  whatsapp: '573000000000',
-  // Cómo se muestra el número en pantalla (también de ejemplo, reemplazar).
-  whatsappVisible: '+57 300 000 0000',
+  whatsapp: '573102097622',
+  // Cómo se muestra el número en pantalla.
+  whatsappVisible: '+57 310 209 7622',
 
-  // Redes sociales (enlaces de ejemplo, reemplazar si se crean cuentas reales).
+  // Redes sociales.
   instagramUsuario: '@arepaslasdelicias',
   instagram: 'https://instagram.com/arepaslasdelicias',
   facebookNombre: 'Arepas Las Delicias',

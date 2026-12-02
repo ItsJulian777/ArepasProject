@@ -205,7 +205,7 @@ export default function ContactForm() {
         <FaPaperPlane aria-hidden="true" /> Enviar por WhatsApp
       </button>
 
-      <p className="nota contact-form__privacy">Proyecto académico: los datos no se almacenan.</p>
+      <p className="nota contact-form__privacy">Tus datos no se guardan: el mensaje se envía directamente por WhatsApp.</p>
 
       {/* Mensaje de confirmación (aria-live para lectores de pantalla) */}
       <div aria-live="polite">

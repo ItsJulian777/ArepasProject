@@ -39,19 +39,6 @@
   max-width: 640px;
 }
 
-.hero__badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: var(--amarillo);
-  color: var(--oscuro);
-  font-weight: 700;
-  font-size: 0.85rem;
-  padding: 0.35rem 0.85rem;
-  border-radius: 999px;
-  margin-bottom: 1.25rem;
-}
-
 .hero__title {
   font-size: clamp(2.3rem, 9vw, 4.5rem);
   font-weight: 800;

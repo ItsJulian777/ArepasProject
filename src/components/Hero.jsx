@@ -1,4 +1,4 @@
-import { FaArrowDown, FaGraduationCap } from 'react-icons/fa';
+import { FaArrowDown } from 'react-icons/fa';
 import heroImg from '../assets/images/hero.jpg';
 import './Hero.css';
 
@@ -15,9 +15,6 @@ export default function Hero() {
       <div className="hero__overlay" aria-hidden="true" />
 
       <div className="hero__content container">
-        <p className="hero__badge">
-          <FaGraduationCap aria-hidden="true" /> Proyecto académico – Emprendimiento ficticio
-        </p>
         <h1 id="titulo-inicio" className="hero__title">
           AREPAS LAS DELICIAS
         </h1>

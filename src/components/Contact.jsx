@@ -9,7 +9,7 @@ export default function Contact() {
   const datos = [
     { id: 'instagram', icono: FaInstagram, etiqueta: 'Instagram', valor: config.instagramUsuario },
     { id: 'facebook', icono: FaFacebookF, etiqueta: 'Facebook', valor: config.facebookNombre },
-    { id: 'whatsapp', icono: FaWhatsapp, etiqueta: 'WhatsApp', valor: `${config.whatsappVisible} (número de ejemplo)` },
+    { id: 'whatsapp', icono: FaWhatsapp, etiqueta: 'WhatsApp', valor: config.whatsappVisible },
     { id: 'horario', icono: FaClock, etiqueta: 'Horario', valor: config.horario },
   ];
 

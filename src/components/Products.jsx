@@ -45,7 +45,7 @@ export default function Products() {
         </div>
 
         <p className="nota products__nota">
-          Los precios son estimados y corresponden a este proyecto académico.
+          Los precios pueden variar según la temporada y la disponibilidad de ingredientes.
         </p>
       </div>
     </section>

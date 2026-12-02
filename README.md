@@ -3,8 +3,7 @@
 Página web de una sola página para **Arepas Las Delicias**, un emprendimiento gastronómico de arepas
 rellenas colombianas.
 
-> **Proyecto académico – Emprendimiento ficticio.** Los precios, el número de WhatsApp y las redes
-> sociales son datos de ejemplo. La página no tiene pagos en línea ni guarda datos de los visitantes.
+> La página no tiene pagos en línea ni guarda datos de los visitantes.
 
 ## Contenido
 
@@ -114,4 +113,4 @@ src/
 
 ---
 
-© 2026 Arepas Las Delicias – Proyecto académico. Emprendimiento ficticio sin fines comerciales.
+© 2026 Arepas Las Delicias. Todos los derechos reservados.
